@@ -1,0 +1,15 @@
+{
+  "name": "ecommerce-website",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "description": "Final Year Project for students as carthive ecommerce website by Eswar. Top class Website Development project made with HTML, CSS & JS.",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

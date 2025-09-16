@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | CartHive</title>
+  <meta name="description" content="Learn about CartHive - smart shopping, fast delivery, trusted sellers.">
+  <meta name="author" content="Eswar Babu">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hero-about{background:linear-gradient(135deg,#1b1f29,#2c3e50);color:#fff;padding:90px 0;text-align:center;}
+    .hero-about h1{font-weight:700;font-size:3rem;}
+    .section-title{text-align:center;margin:60px 0 30px;font-weight:600;}
+    .values-card{background:#fff;border-radius:10px;padding:25px;box-shadow:0 8px 24px -8px rgba(0,0,0,.12);height:100%;}
+    .values-card h5{font-weight:600;margin-bottom:12px;}
+    .stats-wrap{background:#f7f9fc;padding:50px 0;margin-top:40px;}
+    .stat-box{text-align:center;padding:20px 10px;}
+    .stat-box h2{font-weight:700;font-size:2.2rem;margin:0;}
+    .trusted{background:#fff;padding:60px 0;}
+    .trusted-logos img{max-height:50px;filter:grayscale(100%);opacity:.7;transition:.3s;}
+    .trusted-logos img:hover{filter:none;opacity:1;}
+    .story p{line-height:1.6;font-size:1.05rem;}
+    .cta-box{background:#1b1f29;color:#fff;padding:50px;border-radius:14px;text-align:center;margin:70px 0 40px;}
+    .cta-box h2{font-weight:600;margin-bottom:15px;}
+    footer{background:#10141b;color:#b5bcc6;padding:35px 0;margin-top:40px;font-size:.9rem;}
+    footer a{color:#e0e6ed;}
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background:#121821;">
+    <a class="navbar-brand font-weight-bold" href="index.html">CartHive</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item active"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="index2.html" class="nav-link">Products</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        <li class="nav-item"><a href="register.html" class="nav-link">Account</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero-about">
+    <div class="container">
+      <h1>Powering Smarter Everyday Shopping</h1>
+      <p class="lead mt-3 mb-0">CartHive brings together quality products, trusted sellers, secure checkout & lightning-fast delivery.</p>
+    </div>
+  </header>
+
+  <section class="story py-5">
+    <div class="container">
+      <h2 class="section-title">Our Story</h2>
+      <div class="row align-items-center mt-4">
+        <div class="col-md-6 mb-4 mb-md-0">
+          <p>CartHive started with a simple belief: online shopping should feel personal, transparent and effortless. We focus on curated selection over clutter, reliability over gimmicks, and experience over noise.</p>
+          <p>Every feature we build revolves around trust—authentic listings, secure payments, clear delivery tracking, and responsive support. We're continuously evolving to help sellers grow and buyers discover what they need faster.</p>
+        </div>
+        <div class="col-md-6 text-center">
+          <img src="images/laptop-banner.png" alt="CartHive platform" class="img-fluid" style="max-height:300px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="values pb-5">
+    <div class="container">
+      <h2 class="section-title">What Drives Us</h2>
+      <div class="row mt-4">
+        <div class="col-md-4 mb-4"><div class="values-card"><h5>Trust & Authenticity</h5><p>Verified sellers, clear quality standards and fraud prevention help you buy confidently.</p></div></div>
+        <div class="col-md-4 mb-4"><div class="values-card"><h5>Customer Obsessed</h5><p>Fast support, meaningful recommendations and an interface that stays out of your way.</p></div></div>
+        <div class="col-md-4 mb-4"><div class="values-card"><h5>Fair Marketplace</h5><p>We empower independent brands with smart tools for inventory, analytics and fulfillment.</p></div></div>
+        <div class="col-md-4 mb-4"><div class="values-card"><h5>Secure by Design</h5><p>Encrypted sessions, hashed credentials and monitored activity to protect accounts & payments.</p></div></div>
+        <div class="col-md-4 mb-4"><div class="values-card"><h5>Frictionless Checkout</h5><p>Saved carts, address memory, multiple payment options and real-time order updates.</p></div></div>
+        <div class="col-md-4 mb-4"><div class="values-card"><h5>Data Guided</h5><p>We optimize search, relevance and logistics using meaningful behavioral signals (never selling user data).</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-wrap">
+    <div class="container">
+      <div class="row">
+        <div class="col-6 col-md-3 stat-box"><h2 id="stat-products">0</h2><p>Products Listed</p></div>
+        <div class="col-6 col-md-3 stat-box"><h2 id="stat-sellers">0</h2><p>Verified Sellers</p></div>
+        <div class="col-6 col-md-3 stat-box"><h2 id="stat-orders">0</h2><p>Orders Processed</p></div>
+        <div class="col-6 col-md-3 stat-box"><h2 id="stat-csat">0%</h2><p>Customer Satisfaction</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trusted">
+    <div class="container">
+      <h2 class="section-title">Trusted Experience</h2>
+      <p class="text-center mb-5">We collaborate with logistics, payment and technology partners to deliver reliability at scale.</p>
+      <div class="row trusted-logos justify-content-center text-center">
+        <div class="col-4 col-md-2 mb-4"><img src="images/amazon_PNG24.png" class="img-fluid" alt="Partner"></div>
+        <div class="col-4 col-md-2 mb-4"><img src="images/paypal_PNG19.png" class="img-fluid" alt="Partner"></div>
+        <div class="col-4 col-md-2 mb-4"><img src="images/mastercard_PNG7.png" class="img-fluid" alt="Partner"></div>
+        <div class="col-4 col-md-2 mb-4"><img src="images/apple_logo_PNG19675.png" class="img-fluid" alt="Partner"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="cta-box">
+      <h2>Build Your Brand on CartHive</h2>
+      <p class="mb-4">Are you a creator, merchant or niche manufacturer? Reach quality audiences without noise.</p>
+      <a href="register.html" class="btn btn-light btn-lg font-weight-bold">Get Started</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="row">
+  <div class="col-md-6 mb-3 mb-md-0">&copy; <span id="year"></span> CartHive. Built by Eswar Babu.</div>
+        <div class="col-md-6 text-md-right">
+          <a href="#" class="mr-3">Privacy</a>
+          <a href="#" class="mr-3">Terms</a>
+          <a href="contact.html">Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Animate stats (placeholder values can be replaced via API later)
+    const stats = [ {id:'stat-products',val:1250}, {id:'stat-sellers',val:340}, {id:'stat-orders',val:8720}, {id:'stat-csat',val:98, suffix:'%'} ];
+    stats.forEach(s=>{
+      let cur=0; const target=s.val; const step=Math.max(1,Math.floor(target/100));
+      const el=document.getElementById(s.id);
+      const int=setInterval(()=>{cur+=step; if(cur>=target){cur=target; clearInterval(int);} el.textContent=cur + (s.suffix||'');},15);
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
+</html>
